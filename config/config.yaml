@@ -33,6 +33,6 @@ execution:
   facefusion_path: "facefusion.py" # Path to facefusion entry script (if external)
   headless: true
   execution_providers: ["CPUExecutionProvider"] # e.g. ["CUDAExecutionProvider", "CPUExecutionProvider"] or ["CPUExecutionProvider"]
-  execution_thread_count: 4
+  execution_thread_count: 8    # Optimized for Xeon Gold 6240 (Sweet spot for ONNX)
   face_selector_mode: "one"
   output_dir: "output/results"
