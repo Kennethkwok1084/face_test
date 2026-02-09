@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project Data & Output
+# Ignore all data in source and target directories but keep the folder structure
+data/source/*
+!data/source/.gitkeep
+data/target_videos/*
+!data/target_videos/.gitkeep
+
+# Ignore all outputs (DBs, results, tasks)
+output/db/*
+!output/db/.gitkeep
+output/tasks/*
+!output/tasks/.gitkeep
+output/results/*
+!output/results/.gitkeep
+output/reports/*
+!output/reports/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# System
+.DS_Store
+Thumbs.db
+
+# InsightFace Models (if downloaded locally)
+.insightface/
+models/
+
+# Streamlit
+.streamlit/
