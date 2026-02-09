@@ -1,0 +1,38 @@
+# FaceFusion Automation Pipeline Configuration
+
+global:
+  device: "cpu"  # "cuda" or "cpu"
+  log_level: "INFO"
+  output_dir: "output"
+  db_path: "output/db/face_data.db" # SQLite database path
+
+clustering:
+  input_path: "data/source"
+  output_path: "output/db/source_clusters.json" # Keep for compatibility/debug
+  algorithm: "DBSCAN"
+  params:
+    eps: 0.5        # DBSCAN eps parameter
+    min_samples: 1  # DBSCAN min_samples - relaxed to 1 to ensure every face gets a cluster if unique
+  min_face_size: [64, 64] # Minimum face resolution
+  det_score_threshold: 0.5
+
+indexer:
+  input_path: "data/target_videos"
+  output_path: "output/db/target_faces.jsonl" # Keep for compatibility/debug
+  frame_interval: 30 # Process 1 frame every N frames (e.g. 30 for ~1fps at 30fps video)
+  min_face_size: [64, 64]
+  det_score_threshold: 0.6
+
+matching:
+  source_db_path: "output/db/source_clusters.json" # Legacy
+  target_db_path: "output/db/target_faces.jsonl"   # Legacy
+  output_path: "output/tasks/tasks.pending.jsonl"  # Legacy
+  similarity_threshold: 0.40 # Cosine similarity threshold
+
+execution:
+  facefusion_path: "facefusion.py" # Path to facefusion entry script (if external)
+  headless: true
+  execution_providers: ["CPUExecutionProvider"] # e.g. ["CUDAExecutionProvider", "CPUExecutionProvider"] or ["CPUExecutionProvider"]
+  execution_thread_count: 4
+  face_selector_mode: "one"
+  output_dir: "output/results"

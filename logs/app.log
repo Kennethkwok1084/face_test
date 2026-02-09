@@ -1,0 +1,98 @@
+2026-02-09 23:23:13,161 - Main - INFO - Running stage: all
+2026-02-09 23:23:13,161 - Cluster - INFO - Starting clustering on data/source
+2026-02-09 23:23:15,483 - Cluster - INFO - Extracting features...
+2026-02-09 23:23:15,620 - Cluster - ERROR - No valid faces found for clustering.
+2026-02-09 23:23:15,705 - Indexer - INFO - Starting indexing on data/target_videos
+2026-02-09 23:25:19,088 - Indexer - INFO - Indexing complete. Indexed 283 faces. Saved to output/db/target_faces.jsonl
+2026-02-09 23:25:19,122 - Matcher - INFO - Loading source clusters...
+2026-02-09 23:25:19,125 - Matcher - WARNING - No source clusters found.
+2026-02-09 23:25:19,125 - Main - INFO - Done.
+2026-02-09 23:25:53,806 - Main - INFO - Running stage: all
+2026-02-09 23:25:53,807 - Cluster - INFO - Starting clustering on data/source
+2026-02-09 23:25:55,697 - Cluster - INFO - Extracting features...
+2026-02-09 23:26:11,845 - Main - INFO - Running stage: all
+2026-02-09 23:26:11,845 - Cluster - INFO - Starting clustering on data/source
+2026-02-09 23:26:12,678 - Cluster - INFO - Extracting features...
+2026-02-09 23:26:12,682 - Cluster - INFO - Running DBSCAN (eps=0.5, min_samples=2)...
+2026-02-09 23:26:12,698 - Cluster - INFO - Clustering complete. Found 1 clusters. Saved to output/db/source_clusters.json
+2026-02-09 23:26:12,717 - Indexer - INFO - Starting indexing on data/target_videos
+2026-02-09 23:28:15,960 - Indexer - INFO - Indexing complete. Indexed 283 faces. Saved to output/db/target_faces.jsonl
+2026-02-09 23:28:15,978 - Matcher - INFO - Loading source clusters...
+2026-02-09 23:28:15,979 - Matcher - INFO - Loaded 1 source clusters.
+2026-02-09 23:28:15,979 - Matcher - INFO - Processing target faces and matching...
+2026-02-09 23:28:16,034 - Matcher - INFO - Matching complete. Generated 0 tasks. Saved to output/tasks/tasks.pending.jsonl
+2026-02-09 23:28:16,034 - Main - INFO - Done.
+2026-02-09 23:36:43,156 - Main - INFO - Running stage: cluster
+2026-02-09 23:36:43,156 - Cluster - INFO - Starting clustering on data/source
+2026-02-09 23:36:43,185 - Cluster - WARNING - No images found in source directory.
+2026-02-09 23:36:43,185 - Main - INFO - Done.
+2026-02-09 23:37:03,545 - Main - INFO - Running stage: cluster
+2026-02-09 23:37:03,546 - Cluster - INFO - Starting clustering on data/source
+2026-02-09 23:37:04,403 - Cluster - INFO - Extracting features...
+2026-02-09 23:37:04,405 - Cluster - INFO - Running DBSCAN (eps=0.5, min_samples=2)...
+2026-02-09 23:37:04,407 - Cluster - INFO - Saving results to database...
+2026-02-09 23:37:04,463 - Cluster - INFO - Clustering complete. Found 1 clusters. Data saved to output/db/face_data.db
+2026-02-09 23:37:04,487 - Main - INFO - Done.
+2026-02-09 23:43:41,301 - Main - INFO - Running stage: match
+2026-02-09 23:43:41,302 - Main - INFO - Running stage: index
+2026-02-09 23:43:41,303 - Indexer - INFO - Starting indexing on data/target_videos
+2026-02-09 23:43:41,303 - Matcher - INFO - Starting matching...
+2026-02-09 23:43:41,308 - Matcher - INFO - Loaded 1 source clusters.
+2026-02-09 23:43:41,308 - Matcher - INFO - Matching against target faces...
+2026-02-09 23:43:41,320 - Matcher - INFO - Matching complete. Generated 0 tasks. Saved to output/db/face_data.db
+2026-02-09 23:43:41,320 - Main - INFO - Done.
+2026-02-09 23:47:49,786 - Cluster - INFO - Starting clustering on data/source
+2026-02-09 23:53:02,681 - Main - INFO - Running stage: cluster
+2026-02-09 23:53:02,682 - Cluster - INFO - Starting clustering on data/source
+2026-02-09 23:53:02,682 - Cluster - WARNING - No images found in source directory.
+2026-02-09 23:53:02,682 - Main - INFO - Done.
+2026-02-09 23:54:21,034 - Main - INFO - Running stage: match
+2026-02-09 23:54:21,035 - Matcher - INFO - Starting matching...
+2026-02-09 23:54:21,035 - Matcher - INFO - Loaded 1 source clusters.
+2026-02-09 23:54:21,036 - Matcher - INFO - Matching against target faces...
+2026-02-09 23:54:21,075 - Matcher - INFO - Matching complete. Generated 0 tasks. Saved to output/db/face_data.db
+2026-02-09 23:54:21,075 - Main - INFO - Done.
+2026-02-09 23:54:36,134 - Main - INFO - Running stage: index
+2026-02-09 23:54:36,134 - Indexer - INFO - Starting indexing on data/target_videos
+2026-02-10 00:00:37,186 - Main - INFO - Running stage: cluster
+2026-02-10 00:00:37,186 - Cluster - INFO - Starting clustering on data/source
+2026-02-10 00:00:42,028 - Cluster - INFO - Extracting features...
+2026-02-10 00:00:48,333 - Cluster - INFO - Running DBSCAN (eps=0.5, min_samples=2)...
+2026-02-10 00:00:48,345 - Cluster - INFO - Saving results to database...
+2026-02-10 00:00:48,345 - Cluster - INFO - Clustering complete. Found 0 clusters. Data saved to output/db/face_data.db
+2026-02-10 00:00:48,362 - Main - INFO - Done.
+2026-02-10 00:01:08,603 - Main - INFO - Running stage: index
+2026-02-10 00:01:08,603 - Indexer - INFO - Starting indexing on data/target_videos
+2026-02-10 00:03:28,780 - Indexer - INFO - Indexing complete. Indexed 283 faces. Saved to output/db/face_data.db
+2026-02-10 00:03:28,794 - Main - INFO - Done.
+2026-02-10 00:03:47,136 - Main - INFO - Running stage: match
+2026-02-10 00:03:47,136 - Matcher - INFO - Starting matching...
+2026-02-10 00:03:47,138 - Matcher - ERROR - No source clusters found in DB.
+2026-02-10 00:03:47,138 - Main - INFO - Done.
+2026-02-10 00:09:20,120 - Main - INFO - Running stage: cluster
+2026-02-10 00:09:20,121 - Cluster - INFO - Starting clustering on data/source
+2026-02-10 00:09:21,843 - Cluster - INFO - Extracting features...
+2026-02-10 00:09:26,223 - Cluster - INFO - Running DBSCAN (eps=0.5, min_samples=1)...
+2026-02-10 00:09:26,227 - Cluster - INFO - Saving results to database...
+2026-02-10 00:09:26,297 - Cluster - INFO - Clustering complete. Found 6 clusters. Data saved to output/db/face_data.db
+2026-02-10 00:09:26,308 - Main - INFO - Done.
+2026-02-10 00:09:36,654 - Main - INFO - Running stage: match
+2026-02-10 00:09:36,654 - Matcher - INFO - Starting matching...
+2026-02-10 00:09:36,656 - Matcher - INFO - Loaded 6 source clusters.
+2026-02-10 00:09:36,656 - Matcher - INFO - Matching against target faces...
+2026-02-10 00:09:36,871 - Matcher - INFO - Matching complete. Generated 0 tasks. Saved to output/db/face_data.db (Table: tasks)
+2026-02-10 00:09:36,871 - Main - INFO - Done.
+2026-02-10 00:09:52,824 - Cluster - INFO - Starting clustering on /tmp/face_test_empty_source
+2026-02-10 00:09:52,824 - Cluster - WARNING - No images found in source directory.
+2026-02-10 00:10:19,175 - Cluster - INFO - Starting clustering on /tmp/face_test_dup
+2026-02-10 00:10:20,587 - Cluster - INFO - Extracting features...
+2026-02-10 00:10:22,106 - Cluster - INFO - Running DBSCAN (eps=0.5, min_samples=1)...
+2026-02-10 00:10:22,109 - Cluster - INFO - Saving results to database...
+2026-02-10 00:10:22,112 - Cluster - INFO - Clustering complete. Found 1 clusters. Data saved to /tmp/face_test_dup.db
+2026-02-10 00:11:59,262 - Main - INFO - Running stage: cluster
+2026-02-10 00:11:59,262 - Cluster - INFO - Starting clustering on data/source
+2026-02-10 00:12:00,517 - Cluster - INFO - Extracting features...
+2026-02-10 00:12:04,444 - Cluster - INFO - Running DBSCAN (eps=0.5, min_samples=1)...
+2026-02-10 00:12:04,450 - Cluster - INFO - Saving results to database...
+2026-02-10 00:12:04,527 - Cluster - INFO - Clustering complete. Found 6 clusters. Data saved to output/db/face_data.db
+2026-02-10 00:12:04,536 - Main - INFO - Done.
